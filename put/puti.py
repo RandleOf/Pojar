@@ -1,6 +1,6 @@
 import matplotlib.pyplot as plt
 import numpy as np
-from def_put import finish
+from deff import finish, mat, koord, kletka, minsind, isparenie
 
 
 start_pos = np.array([0, 50])
@@ -68,4 +68,5 @@ plt.ylim(-1 , 100)
 plt.grid()
 plt.plot(x, y)
 plt.show()
+
 plt.gca().set_aspect('equal')
